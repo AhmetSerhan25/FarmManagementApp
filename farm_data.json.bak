@@ -1,0 +1,484 @@
+{
+  "animals": [
+    {
+      "tagId": "0077",
+      "species": "CATTLE",
+      "breed": "Simmental",
+      "sex": "MALE",
+      "dateOfBirth": "2024-05-10",
+      "weightKg": 570.0,
+      "targetWeightKg": 560.0,
+      "purpose": "MEAT",
+      "status": "MARKET_READY",
+      "currentZoneName": "Paddock 13",
+      "dailyFeedKg": 12.0,
+      "dailyWaterL": 28.0,
+      "activeHealthIssue": "NO_ISSUE"
+    },
+    {
+      "tagId": "4023",
+      "species": "CATTLE",
+      "breed": "Simmental",
+      "sex": "MALE",
+      "dateOfBirth": "2024-08-01",
+      "weightKg": 550.0,
+      "targetWeightKg": 600.0,
+      "purpose": "MEAT",
+      "status": "FEEDING",
+      "currentZoneName": "Paddock 13",
+      "dailyFeedKg": 12.0,
+      "dailyWaterL": 28.0,
+      "activeHealthIssue": "NO_ISSUE"
+    },
+    {
+      "tagId": "9919",
+      "species": "CATTLE",
+      "breed": "Holstein",
+      "sex": "FEMALE",
+      "dateOfBirth": "2023-03-15",
+      "weightKg": 123.0,
+      "targetWeightKg": 0.0,
+      "purpose": "DAIRY",
+      "status": "LACTATING",
+      "currentZoneName": "Paddock 3",
+      "dailyFeedKg": 9.5,
+      "dailyWaterL": 24.5,
+      "activeHealthIssue": "NO_ISSUE"
+    },
+    {
+      "tagId": "1234",
+      "species": "CATTLE",
+      "breed": "Simmental",
+      "sex": "FEMALE",
+      "dateOfBirth": "2024-01-20",
+      "weightKg": 420.0,
+      "targetWeightKg": 0.0,
+      "purpose": "BREEDING",
+      "status": "NORMAL",
+      "currentZoneName": "Paddock 3",
+      "dailyFeedKg": 9.5,
+      "dailyWaterL": 24.5,
+      "activeHealthIssue": "NO_ISSUE"
+    },
+    {
+      "tagId": "TR 2346 3452",
+      "species": "SHEEP",
+      "breed": "Simmental",
+      "sex": "MALE",
+      "dateOfBirth": "2025-11-25",
+      "weightKg": 220.0,
+      "targetWeightKg": 600.0,
+      "purpose": "MEAT",
+      "status": "FEEDING",
+      "currentZoneName": "Paddock 13",
+      "dailyFeedKg": 12.0,
+      "dailyWaterL": 28.0,
+      "activeHealthIssue": "NO_ISSUE"
+    }
+  ],
+  "zones": [
+    {
+      "name": "Paddock 13",
+      "animalType": "CATTLE",
+      "kind": "PADDOCK",
+      "capacity": 50,
+      "feedPerHeadKg": 12.0,
+      "waterPerHeadL": 28.0,
+      "feedItem": {
+        "itemName": "Abalı Feed",
+        "category": "FEED",
+        "unit": "KG",
+        "inStock": 34800.0,
+        "threshold": 5000.0,
+        "status": "NORMAL"
+      },
+      "quarantine": false
+    },
+    {
+      "name": "Paddock 3",
+      "animalType": "CATTLE",
+      "kind": "PADDOCK",
+      "capacity": 40,
+      "feedPerHeadKg": 9.5,
+      "waterPerHeadL": 24.5,
+      "feedItem": {
+        "itemName": "Abalı Feed",
+        "category": "FEED",
+        "unit": "KG",
+        "inStock": 34800.0,
+        "threshold": 5000.0,
+        "status": "NORMAL"
+      },
+      "quarantine": false
+    },
+    {
+      "name": "Coop 1 (Poultry)",
+      "animalType": "POULTRY",
+      "kind": "COOP",
+      "capacity": 100,
+      "feedPerHeadKg": 0.2,
+      "waterPerHeadL": 0.5,
+      "feedItem": {
+        "itemName": "Corn Meal",
+        "category": "FEED",
+        "unit": "KG",
+        "inStock": 5004.0,
+        "threshold": 6000.0,
+        "status": "LOW_STOCK"
+      },
+      "quarantine": false
+    },
+    {
+      "name": "Quarantine Ward",
+      "animalType": "CATTLE",
+      "kind": "BARN",
+      "capacity": 15,
+      "feedPerHeadKg": 10.0,
+      "waterPerHeadL": 25.0,
+      "feedItem": {
+        "itemName": "Abalı Feed",
+        "category": "FEED",
+        "unit": "KG",
+        "inStock": 34800.0,
+        "threshold": 5000.0,
+        "status": "NORMAL"
+      },
+      "quarantine": true
+    }
+  ],
+  "inventory": [
+    {
+      "itemName": "Abalı Feed",
+      "category": "FEED",
+      "unit": "KG",
+      "inStock": 34800.0,
+      "threshold": 5000.0,
+      "status": "NORMAL"
+    },
+    {
+      "itemName": "Diesel (Mazot)",
+      "category": "FUEL",
+      "unit": "L",
+      "inStock": 29800.0,
+      "threshold": 3000.0,
+      "status": "NORMAL"
+    },
+    {
+      "itemName": "Bavet Meloxicam",
+      "category": "MEDICATION",
+      "unit": "ML",
+      "inStock": 7985.0,
+      "threshold": 1000.0,
+      "status": "NORMAL"
+    },
+    {
+      "itemName": "Corn Meal",
+      "category": "FEED",
+      "unit": "KG",
+      "inStock": 5004.0,
+      "threshold": 6000.0,
+      "status": "LOW_STOCK"
+    },
+    {
+      "itemName": "Ademin",
+      "category": "MEDICATION",
+      "unit": "ML",
+      "inStock": 200.0,
+      "threshold": 500.0,
+      "status": "CRITICAL"
+    }
+  ],
+  "treatments": [],
+  "protocols": [
+    {
+      "protocolName": "Standard Respiratory Care",
+      "targetDiagnosis": "RESPIRATORY",
+      "defaultMed": {
+        "itemName": "Bavet Meloxicam",
+        "category": "MEDICATION",
+        "unit": "ML",
+        "inStock": 7985.0,
+        "threshold": 1000.0,
+        "status": "NORMAL"
+      },
+      "dosageMl": 25.0,
+      "frequencyHours": 12,
+      "durationDays": 5,
+      "autoQuarantine": true
+    }
+  ],
+  "transactions": [
+    {
+      "date": "2026-11-23",
+      "category": "LIVESTOCK_SOLD",
+      "description": "TR 838248828 (386 kg)",
+      "type": "REVENUE",
+      "amount": 1386000.0,
+      "status": "COMPLETED"
+    },
+    {
+      "date": "2026-11-20",
+      "category": "STOCK_PURCHASE",
+      "description": "Bulk Feed Restocking (Abalı Feed)",
+      "type": "EXPENSE",
+      "amount": 45000.0,
+      "status": "COMPLETED"
+    },
+    {
+      "date": "2026-11-20",
+      "category": "MILK_SOLD",
+      "description": "Weekly Milk Contract (1,200 L)",
+      "type": "REVENUE",
+      "amount": 142400.0,
+      "status": "COMPLETED"
+    },
+    {
+      "date": "2026-11-17",
+      "category": "MEDS_VACCINES",
+      "description": "Medicine \u0026 Quarantine Supplies",
+      "type": "EXPENSE",
+      "amount": 145000.0,
+      "status": "COMPLETED"
+    },
+    {
+      "date": "2026-11-13",
+      "category": "LIVESTOCK_BOUGHT",
+      "description": "TR 1234556789 purchase (Besi)",
+      "type": "EXPENSE",
+      "amount": 170000.0,
+      "status": "COMPLETED"
+    }
+  ],
+  "users": [
+    {
+      "userId": "001",
+      "fullName": "Gökmen",
+      "username": "gokmen",
+      "emailAddress": "asgironman@gmail.com",
+      "passwordHash": "L9uw8Cvg8wg2qVcfdGne74K+bJCI0z3gO/ARu5qZFj8\u003d",
+      "salt": "VriNg5zzQAegP9VEPk06Uw\u003d\u003d",
+      "passwordIterations": 210000,
+      "role": "ADMIN"
+    },
+    {
+      "userId": "005",
+      "fullName": "Serhan Gorukmez",
+      "username": "serhanG",
+      "emailAddress": "ahmetserhangorukmezz@gmail.com",
+      "passwordHash": "NuMgtt2PPXWglSfnn0ITmSB6nQv9aa4SnUYw+B42A50\u003d",
+      "salt": "nfbGDyNE1TtwJ3W09siU+w\u003d\u003d",
+      "passwordIterations": 210000,
+      "role": "COOP_WORKER"
+    }
+  ],
+  "duties": [],
+  "tasks": [
+    {
+      "taskId": 1,
+      "title": "TR 16 0043 Entry Vaccination",
+      "type": "BIOSECURITY",
+      "dueTime": "2026-11-25T20:10:00.340563500",
+      "status": "COMPLETED",
+      "orderQuantity": 0.0
+    },
+    {
+      "taskId": 2,
+      "title": "Paddock 13 Morning Feed",
+      "type": "FEEDING",
+      "dueTime": "2026-11-25T18:10:00.349126100",
+      "status": "COMPLETED",
+      "relatedItem": {
+        "itemName": "Abalı Feed",
+        "category": "FEED",
+        "unit": "KG",
+        "inStock": 34800.0,
+        "threshold": 5000.0,
+        "status": "NORMAL"
+      },
+      "orderQuantity": 0.0
+    },
+    {
+      "taskId": 3,
+      "title": "Corn Meal Stock Reorder Approval",
+      "type": "AUTO_ORDER",
+      "assignedTo": {
+        "userId": "001",
+        "fullName": "Gökmen",
+        "username": "gokmen",
+        "emailAddress": "asgironman@gmail.com",
+        "passwordHash": "L9uw8Cvg8wg2qVcfdGne74K+bJCI0z3gO/ARu5qZFj8\u003d",
+        "salt": "VriNg5zzQAegP9VEPk06Uw\u003d\u003d",
+        "passwordIterations": 210000,
+        "role": "ADMIN"
+      },
+      "dueTime": "2026-11-26T16:10:00.373381500",
+      "status": "COMPLETED",
+      "relatedItem": {
+        "itemName": "Corn Meal",
+        "category": "FEED",
+        "unit": "KG",
+        "inStock": 5004.0,
+        "threshold": 6000.0,
+        "status": "LOW_STOCK"
+      },
+      "orderQuantity": 0.0
+    },
+    {
+      "taskId": 4,
+      "title": "Ademin Stock Reorder Approval",
+      "type": "AUTO_ORDER",
+      "assignedTo": {
+        "userId": "001",
+        "fullName": "Gökmen",
+        "username": "gokmen",
+        "emailAddress": "asgironman@gmail.com",
+        "passwordHash": "L9uw8Cvg8wg2qVcfdGne74K+bJCI0z3gO/ARu5qZFj8\u003d",
+        "salt": "VriNg5zzQAegP9VEPk06Uw\u003d\u003d",
+        "passwordIterations": 210000,
+        "role": "ADMIN"
+      },
+      "dueTime": "2026-11-26T16:10:00.377645700",
+      "status": "COMPLETED",
+      "relatedItem": {
+        "itemName": "Ademin",
+        "category": "MEDICATION",
+        "unit": "ML",
+        "inStock": 200.0,
+        "threshold": 500.0,
+        "status": "CRITICAL"
+      },
+      "orderQuantity": 0.0
+    },
+    {
+      "taskId": 5,
+      "title": "Corn Meal Stock Reorder Approval",
+      "type": "AUTO_ORDER",
+      "assignedTo": {
+        "userId": "001",
+        "fullName": "Gökmen",
+        "username": "gokmen",
+        "emailAddress": "asgironman@gmail.com",
+        "passwordHash": "L9uw8Cvg8wg2qVcfdGne74K+bJCI0z3gO/ARu5qZFj8\u003d",
+        "salt": "VriNg5zzQAegP9VEPk06Uw\u003d\u003d",
+        "passwordIterations": 210000,
+        "role": "ADMIN"
+      },
+      "dueTime": "2026-11-30T02:10:26.900849800",
+      "status": "PENDING_APPROVAL",
+      "relatedItem": {
+        "itemName": "Corn Meal",
+        "category": "FEED",
+        "unit": "KG",
+        "inStock": 5004.0,
+        "threshold": 6000.0,
+        "status": "LOW_STOCK"
+      },
+      "orderQuantity": 0.0
+    },
+    {
+      "taskId": 6,
+      "title": "Ademin Stock Reorder Approval",
+      "type": "AUTO_ORDER",
+      "assignedTo": {
+        "userId": "001",
+        "fullName": "Gökmen",
+        "username": "gokmen",
+        "emailAddress": "asgironman@gmail.com",
+        "passwordHash": "L9uw8Cvg8wg2qVcfdGne74K+bJCI0z3gO/ARu5qZFj8\u003d",
+        "salt": "VriNg5zzQAegP9VEPk06Uw\u003d\u003d",
+        "passwordIterations": 210000,
+        "role": "ADMIN"
+      },
+      "dueTime": "2026-11-30T02:10:26.900849800",
+      "status": "PENDING_APPROVAL",
+      "relatedItem": {
+        "itemName": "Ademin",
+        "category": "MEDICATION",
+        "unit": "ML",
+        "inStock": 200.0,
+        "threshold": 500.0,
+        "status": "CRITICAL"
+      },
+      "orderQuantity": 0.0
+    }
+  ],
+  "alerts": [
+    {
+      "alertId": 1,
+      "message": "Supply Level Alert: Corn Meal stock below threshold",
+      "severity": "WARNING",
+      "createdAt": "2026-11-25T16:10:00.372253300",
+      "acknowledged": true
+    },
+    {
+      "alertId": 2,
+      "message": "Critical Stock Alert: Ademin (200 ml)",
+      "severity": "CRITICAL",
+      "createdAt": "2026-11-25T16:10:00.377645700",
+      "acknowledged": true
+    }
+  ],
+  "treatmentPlans": [],
+  "auditEvents": [
+    {
+      "occurredAt": "2026-11-29T02:09:36.309055600",
+      "actorUserId": "001",
+      "actorName": "Gökmen",
+      "action": "Login",
+      "entityType": "Session",
+      "entityId": "001",
+      "details": ""
+    },
+    {
+      "occurredAt": "2026-11-29T02:10:10.487571200",
+      "actorUserId": "001",
+      "actorName": "Gökmen",
+      "action": "Weight updated",
+      "entityType": "Animal",
+      "entityId": "9919",
+      "details": "New weight: 123.0 kg"
+    },
+    {
+      "occurredAt": "2026-11-29T02:11:28.934688800",
+      "actorUserId": "001",
+      "actorName": "Gökmen",
+      "action": "Updated recovery email",
+      "entityType": "User",
+      "entityId": "001",
+      "details": "Recovery address changed."
+    },
+    {
+      "occurredAt": "2026-11-29T02:11:35.102360900",
+      "actorUserId": "001",
+      "actorName": "Gökmen",
+      "action": "Logout",
+      "entityType": "Session",
+      "entityId": "001",
+      "details": ""
+    },
+    {
+      "occurredAt": "2026-11-29T02:19:35.371169300",
+      "actorUserId": "001",
+      "actorName": "Gökmen",
+      "action": "Login",
+      "entityType": "Session",
+      "entityId": "001",
+      "details": ""
+    },
+    {
+      "occurredAt": "2026-11-29T02:23:45.182000300",
+      "actorUserId": "001",
+      "actorName": "Gökmen",
+      "action": "Created",
+      "entityType": "User",
+      "entityId": "serhanG",
+      "details": "Role: Coop Worker"
+    }
+  ],
+  "productionRecords": [],
+  "feedIssueRecords": [],
+  "taskCounter": 7,
+  "alertCounter": 3,
+  "userCounter": 6,
+  "defaultAccountPasswordsInitialized": true
+}
