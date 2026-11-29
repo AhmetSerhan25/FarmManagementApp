@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: farm-management-email-service
+    runtime: node
+    rootDir: email-service
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      - key: GOOGLE_REFRESH_TOKEN
+        sync: false
+      - key: GMAIL_SENDER
+        sync: false
+      - key: OAUTH_SETUP_KEY
+        sync: false
